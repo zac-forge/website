@@ -8,9 +8,9 @@ import { HAWAII_CARD } from "../lib/flags";
  * 2026-11-22.
  *
  * Phrasing rules: the $1B is volume through the platform, never "we sold",
- * and the 90% is client-reported. CCCV is in llms.txt (Drew, 2026-11-13) but
- * stays out of the schema until ccconejovalley.com is live, and its link is
- * the current deployment until then.
+ * and the 90% is client-reported. CCCV is in llms.txt (Drew, 2026-11-13).
+ * ccconejovalley.com went live and the card says so and links there (Drew,
+ * 2026-12-02). No case is in the schema yet, so CCCV is not either.
  */
 /**
  * The words on a case card's link, and its accessible name, which starts
@@ -74,14 +74,14 @@ const LIVE: CaseStudy[] = [
     slug: "calvary-chapel-conejo-valley",
     client: "Calvary Chapel Conejo Valley",
     industry: "Faith-based nonprofit",
-    status: "Launching soon",
+    status: "Live",
     problem: "1,703 sermons from 2001 to 2026 sat on a hosted platform with no backup.",
     built:
       "We rescued the full archive, moved the audio to permanent public hosting, and rebuilt the site on a stack the church owns, for close to nothing a month.",
     proof: ["All 70 old URLs still work."],
     figure: "1,703",
     figureCaption: "sermons saved",
-    product: { label: "Sermon archive and church website", href: "https://cccv.ccconejovalley.workers.dev" },
+    product: { label: "Sermon archive and church website", href: "https://ccconejovalley.com" },
     images: [
       {
         base: "/work/cccv",

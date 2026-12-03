@@ -53,7 +53,7 @@ remotely with clients anywhere in the US.
   built by our team and handed to the people who own it.
 - Calvary Chapel Conejo Valley: 1,703 sermons from 2001 to 2026 rescued from
   a hosted platform with no backup, and the site rebuilt on a stack the
-  church owns. Launching soon.
+  church owns. Live.
 - Heritage Global Partners: all web properties including hgpauction.com, with
   real-time auction creation from the sale floor. Live since 2010, with over
   $1 billion in assets sold through the platform.
