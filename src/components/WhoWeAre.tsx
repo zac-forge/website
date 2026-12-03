@@ -69,9 +69,12 @@ export function WhoWeAre({ bios = true }: { bios?: boolean } = {}) {
             const photo = photoFor(m.slug);
             return (
               <div className="team-member reveal-item" style={step(i)} key={m.slug}>
-                <div className="team-circle" aria-hidden="true">
+                {/* A portrait is content and carries alt text (alt audit,
+                    2026-12-02). The initials fallback repeats the name
+                    beside it, so it stays hidden. */}
+                <div className="team-circle" aria-hidden={photo ? undefined : true}>
                   {photo ? (
-                    <img className="team-photo" src={photo} alt="" width={176} height={176} loading="lazy" />
+                    <img className="team-photo" src={photo} alt={`Portrait of ${m.cardName ?? m.name}`} width={176} height={176} loading="lazy" />
                   ) : (
                     <span className="team-initials">{initials(m.name)}</span>
                   )}
