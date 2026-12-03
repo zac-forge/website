@@ -133,9 +133,13 @@ function page(status: number, title: string, inner: string): Response {
 // at /contact/thanks, /contact/not-sent, and /contact/error. The handler fetches
 // the template, rewrites the [data-slot] elements, and embeds the same values
 // as #contact-data so the client hydrates to exactly what the HTML shows.
+// The response is served at /api/contact, a path the client router does not
+// know, so the data also names the variant and src/main.tsx moves the address
+// to /contact/<variant> before it hydrates. Without that the router replaced
+// every result with the 404 page (found 2026-12-02).
 
 type Variant = "thanks" | "not-sent" | "error";
-type ContactData = { firstName?: string; errors?: string[]; mailto?: string };
+type ContactData = { variant?: Variant; firstName?: string; errors?: string[]; mailto?: string };
 
 function firstName(name: string): string {
   return (name.trim().split(/\s+/)[0] ?? "").slice(0, 40);
@@ -148,7 +152,7 @@ async function result(request: Request, env: ContactEnv, variant: Variant, statu
     console.error("contact: result template missing", variant, tpl.status);
     return fallback();
   }
-  const json = JSON.stringify(data).replace(/</g, "\\u003c");
+  const json = JSON.stringify({ variant, ...data }).replace(/</g, "\\u003c");
   const rewritten = new HTMLRewriter()
     .on("head", { element: (e) => void e.append(`<script id="contact-data" type="application/json">${json}</script>`, { html: true }) })
     .on('[data-slot="name"]', { element: (e) => void e.setInnerContent(data.firstName ? `, ${data.firstName}` : "") })

@@ -17,6 +17,21 @@ import App from "./App.tsx";
 // scroll reveals keep their hidden state for the observer to lift.
 (window as unknown as { __zac?: boolean }).__zac = true;
 
+// The contact handler answers a form post at /api/contact with one of the
+// prerendered result pages and names which in #contact-data. The router has
+// no /api/contact route, so hydrating there swapped the result for the 404
+// page. Moving the address to the page's own route first lets the router
+// hydrate what the handler sent, and a reload shows the neutral page
+// instead of posting the form again.
+try {
+  const sent = JSON.parse(document.getElementById("contact-data")?.textContent || "{}") as { variant?: string };
+  if (sent.variant === "thanks" || sent.variant === "not-sent" || sent.variant === "error") {
+    history.replaceState(null, "", `/contact/${sent.variant}`);
+  }
+} catch {
+  // No data, or not JSON: an ordinary page load.
+}
+
 const root = document.getElementById("root")!;
 const tree = (
   <StrictMode>

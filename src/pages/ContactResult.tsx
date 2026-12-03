@@ -8,14 +8,15 @@ import { BOOKING_URL, CONTACT_EMAIL } from "../lib/links";
 export type ContactResultVariant = "thanks" | "not-sent" | "error";
 
 /** Values the contact handler fills in. Shape shared with functions/api/contact.ts. */
-type ContactData = { firstName?: string; errors?: string[]; mailto?: string };
+type ContactData = { variant?: ContactResultVariant; firstName?: string; errors?: string[]; mailto?: string };
 
 /**
  * The handler (functions/api/contact.ts) serves these prerendered pages,
  * rewrites the [data-slot] elements with the submission's values, and puts
  * the same values in #contact-data so hydration renders exactly what the
  * rewritten HTML already shows. Visited directly, each page shows its
- * neutral defaults.
+ * neutral defaults. The handler answers at /api/contact, so main.tsx moves
+ * the address to this page's own route before hydrating (see there).
  */
 function readContactData(): ContactData {
   if (typeof document === "undefined") return {};
