@@ -29,8 +29,11 @@ const MENU: MenuItem[] = MENU_ORDER.flatMap((path) => {
 });
 
 /**
- * "What we do" as a small menu on desktop: the section link first, then one
- * entry per item in MENU, each with its one-line context under the name. Opens on hover, on click, and on keyboard focus,
+ * "What we do" as a small menu on desktop: one entry per item in MENU, each
+ * with its one-line context under the name. The menu's first entry used to
+ * repeat the button's own name as a link to the home section, removed as a
+ * duplicate (Drew, 2026-12-02). The footer and the mobile nav still link to
+ * the section. Opens on hover, on click, and on keyboard focus,
  * and closes on Escape, on an outside click, and when focus leaves. Every
  * link is in the prerendered HTML whether or not the menu is open, so
  * assistants that do not run JavaScript still find the offer pages.
@@ -79,11 +82,6 @@ function WhatWeDoMenu({ onNavigate }: { onNavigate: () => void }) {
         </span>
       </button>
       <ul id="what-we-do-menu" className="nav-menu-panel surface">
-        <li>
-          <a href="/#what-we-do" onClick={onNavigate}>
-            What we do
-          </a>
-        </li>
         {MENU.map((item) => (
           <li key={item.href}>
             <a href={item.href} onClick={onNavigate}>

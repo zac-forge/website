@@ -186,9 +186,6 @@ body:has(.subpage-hero) .site-header:not([data-scrolled="true"]):not(:has(.site-
   background: var(--color-bg);
   color: var(--color-accent);
 }
-.nav-menu-panel li:first-child a {
-  color: var(--color-text-muted);
-}
 
 /* "Let's talk", the purple pill at the far right (359:1107, 135 x 33). */
 .nav-cta {
