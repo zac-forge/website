@@ -1882,8 +1882,9 @@ button.fix-example-ill:focus-visible {
 }
 
 /* -------------------------------------------------------------- Connect */
-/* 391:1886 and 391:1885: eyebrow, heading, the form, and the mark over a
-   white circle, as the comp's screenshot of the form shows. */
+/* 391:1886 and 391:1885: eyebrow, heading, the form, and the mark. The comp
+   draws the mark over a white circle. The circle's fill is gone (Drew,
+   2026-12-04) and the mark sits on the ground, in the circle's box. */
 .closing {
   --pad-top: var(--space-10);
   --pad-bottom: var(--space-11);
@@ -1970,10 +1971,9 @@ button.fix-example-ill:focus-visible {
   position: relative;
   width: var(--closing-circle);
   aspect-ratio: 1;
-  border-radius: var(--radius-full);
   justify-self: end;
 }
-/* The mark (319 x 332) overhangs the 289 circle by 7 left and 12 up. */
+/* The mark (319 x 332) overhangs the 289 box by 7 left and 12 up. */
 .closing-circle img {
   position: absolute;
   left: -2.4%;

@@ -6,7 +6,7 @@
 
   /* color */
   --color-bg: #EBEBEB;  /* Page ground. */
-  --color-surface: #FFFFFF;  /* Cards, the logo band, the closing circle. */
+  --color-surface: #FFFFFF;  /* Cards and the logo band. */
   --color-text: #000000;  /* Headings, body, nav. */
   --color-text-muted: #646977;  /* Secondary text. The board uses it for the stat figures. */
   --color-placeholder: #D9D9D9;  /* Grey stand-in for imagery that is not decided yet. The board's own convention. */
@@ -99,7 +99,7 @@
   --radius-sm: 4px;  /* Chips and images. */
   --radius-md: 12px;  /* Cards. */
   --radius-card: 14px;  /* The offer cards. */
-  --radius-full: 999px;  /* The pill button and the closing circle. */
+  --radius-full: 999px;  /* The pill button. */
   --radius-sweep: clamp(64px, 18.75vw, 240px);  /* The rounded sweep corner on the colour bands. 240 at 1280, scaled down on small screens. Provisional. */
   --radius-sweep-lg: clamp(96px, 29.7vw, 380px);  /* The wider sweep, top right of the What changed band. Provisional. */
   --radius-image: 8px;

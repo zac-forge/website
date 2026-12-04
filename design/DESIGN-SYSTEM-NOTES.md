@@ -324,6 +324,7 @@ read off their vector paths into `band.*` tokens.
 | Nav hover | Not drawn | 2px yellow underline, text stays white | A colour change alone cannot reach 4.5:1 on the blue. |
 | Footer | None | The live footer, restyled by tokens | Nothing to replace it with. |
 | CONNECT "Principals" (390:1884) | Stray text | Not built | Leftover, per Drew. |
+| CONNECT mark (384:1811, board `8:116`) | The mark over a 289px white circle | The mark on the section's ground, no circle, in the same box | Drew, 2026-12-04: no white behind the Z. The white was never in `z-closing.svg` (a mask, ten paths, and gradients, no background layer), it was the circle's `.surface` fill. The mark's blue bars fade to transparent, so they now fade to the ground grey instead of to white. For Misha to confirm. |
 
 ### Extensions made without MB11 coverage (the comp is desktop only)
 
