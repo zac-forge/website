@@ -444,8 +444,7 @@ body:has(.subpage-hero) .site-header:not([data-scrolled="true"]):not(:has(.site-
   --pad-top: var(--space-10);
   --pad-bottom: var(--space-10);
 }
-.problem-heading,
-.fix-guarantee {
+.problem-heading {
   margin: 0;
   font-family: var(--font-display);
   font-size: min(calc(var(--text-hero) * 1.5), 11vw);
@@ -636,23 +635,38 @@ body:has(.subpage-hero) .site-header:not([data-scrolled="true"]):not(:has(.site-
 .fix-week .h2 {
   max-width: calc(var(--copy-width) + var(--space-6));
 }
+/* Misha's flag (503:599), at the width the Z set had, rising above the
+   eyebrow as in his mock. */
 .art-split-art--fixweek {
   width: var(--fixweek-art);
+  margin-top: calc(var(--space-7) * -1);
 }
-/* The guarantee: a full-width type statement at the Problem heading's size
-   (set with it above), in the accent (9.38:1 on the ground). */
+@media (max-width: 900px) {
+  .art-split-art--fixweek {
+    margin-top: 0;
+  }
+}
+/* The guarantee: one centred line under the cards, a step above their
+   heading, in the Fix blue (Misha's mock of 2026-12-03, 503:552). It is
+   large bold text: 4.27:1 on the ground, 5.09:1 on white. */
 .fix-guarantee {
-  margin-top: var(--space-9);
+  margin: var(--space-8) 0 0;
+  font-family: var(--font-display);
+  font-size: var(--text-subtitle);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-title);
+  letter-spacing: -0.01em;
+  text-align: center;
   text-wrap: balance;
-  color: var(--color-accent);
+  color: var(--color-fix-blue);
 }
 /* "Things we've fixed": three before-and-after cards (design pass,
    2026-11-22). Each is an illustration panel, a category chip, what was
-   wrong, and the outcome band on the accent (white on it 11.18:1). The
+   wrong, and the outcome band on the Fix blue (white on it 5.09:1). The
    three share their rows through subgrid, so the panels, the copy, and the
    outcome bands line up across the row whatever each card's length. */
 .fix-week-examples-heading {
-  margin-top: var(--space-9);
+  margin-top: var(--space-7);
   font-size: var(--text-card);
 }
 .fix-examples {
@@ -783,7 +797,7 @@ button.fix-example-ill:focus-visible {
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-4) var(--space-5);
-  background: linear-gradient(100deg, var(--color-accent), color-mix(in srgb, var(--color-accent) 78%, var(--color-band-blue)));
+  background: var(--color-fix-blue);
   color: var(--color-on-accent);
   font-family: var(--font-display);
   font-size: var(--text-lead);
@@ -808,7 +822,7 @@ button.fix-example-ill:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4) var(--space-7);
-  margin-top: var(--space-7);
+  margin-top: var(--space-8);
 }
 .fix-week-close .callout {
   margin-top: 0;
@@ -842,26 +856,32 @@ button.fix-example-ill:focus-visible {
   column-gap: var(--space-8);
   align-items: end;
 }
-/* Twelve columns. Row one: a narrow card (4) and the featured card (8).
-   Row two: a wide card (7) and a narrow one (5). */
+/* Misha's tile mock of 2026-12-03 (503:536, 503:542, 503:544, 503:546):
+   two rows of one height. Twenty-one columns give both rows from one grid.
+   Row one: the featured card (14, two thirds) and a narrow card (7). Row
+   two: a wide card (12, about 57%) and a narrow one (9). */
 .proof-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(21, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: var(--space-4);
   margin-top: var(--space-7);
 }
-/* The card's surface is its case's accent, deepened with ink: 80% accent
-   at the top (white on it 5.47:1 at worst, the gold) running to 58%. Two
-   ghost capsules in the brand's shape language sit behind as texture. */
+/* The card's surface runs from --case-top to the same colour deepened with
+   ink. --case-top is Misha's colour as drawn where the case sets it inline
+   (2026-12-04: white on the blue 5.49:1, the red 5.11:1, the green
+   6.08:1). Otherwise it is the accent at 80% with ink (the purple, 5.62:1,
+   and the offer pages' panels). Two ghost capsules in the brand's shape
+   language sit behind as texture. */
 .proof-card {
   --case-top: color-mix(in srgb, var(--case-accent) 80%, var(--color-ink));
-  --case-bottom: color-mix(in srgb, var(--case-accent) 58%, var(--color-ink));
+  --case-bottom: color-mix(in srgb, var(--case-top) 72.5%, var(--color-ink));
   position: relative;
   isolation: isolate;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  grid-column: span 4;
+  grid-column: span 7;
   background: linear-gradient(155deg, var(--case-top), var(--case-bottom));
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-rest);
@@ -889,15 +909,15 @@ button.fix-example-ill:focus-visible {
   box-shadow: var(--shadow-raised);
 }
 .proof-card--featured {
-  grid-column: span 8;
+  grid-column: span 14;
 }
 .proof-card--wide {
-  grid-column: span 7;
+  grid-column: span 12;
   flex-direction: row;
   align-items: stretch;
 }
 .proof-card--wide + .proof-card {
-  grid-column: span 5;
+  grid-column: span 9;
 }
 .proof-card-copy {
   display: flex;
@@ -995,7 +1015,6 @@ button.fix-example-ill:focus-visible {
   margin: auto calc(var(--space-7) * -1) 0 var(--space-6);
 }
 .proof-card--featured .proof-card-media {
-  min-height: calc(var(--space-11) + var(--space-8));
   margin-left: calc(var(--space-9) + var(--space-6));
 }
 .proof-card--wide .proof-card-media {
@@ -1048,19 +1067,19 @@ button.fix-example-ill:focus-visible {
 .proof-card:has(.proof-card-link:focus-visible) .browser--back {
   transform: translate(var(--space-2), calc(var(--space-1) * -1));
 }
-/* Tablet: two rows of two, wide beside narrow, then narrow beside wide. */
+/* Tablet: two rows of two, each a wide card beside a narrow one. */
 @media (max-width: 900px) {
   .proof-card,
   .proof-card--wide {
-    grid-column: span 5;
+    grid-column: span 9;
     flex-direction: column;
   }
   .proof-card--wide + .proof-card {
-    grid-column: span 5;
+    grid-column: span 9;
   }
   .proof-card--featured,
   .proof-card--wide {
-    grid-column: span 7;
+    grid-column: span 12;
   }
   .proof-card--wide .proof-card-copy {
     flex: none;
@@ -1085,6 +1104,11 @@ button.fix-example-ill:focus-visible {
   }
   .track-intro {
     margin-top: var(--space-5);
+  }
+  /* Phones: one column, each card its own height. */
+  .proof-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
   }
   .proof-card,
   .proof-card--wide,
@@ -1588,18 +1612,22 @@ button.fix-example-ill:focus-visible {
 
 /* --------------------------------------------------- Credibility strip */
 /* 388:1867 to 388:1871, the comp's four lines. Since the design pass of
-   2026-11-22 a credential row on a dark band inside Proof: ink running to
-   the accent purple (white on it 11.18:1 at the lightest), four equal
-   columns, a line icon in the band's yellow over each line, the anchor in
-   bold, at a size that holds each line to two rows. A ghost capsule and a
-   dotted rule, MB11's line art, sit behind. */
+   2026-11-22 a credential row on a band inside Proof, four equal columns,
+   a line icon in the band's yellow over each line, the anchor in bold, at
+   a size that holds each line to two rows. A ghost capsule and a dotted
+   rule, MB11's line art, sit behind. Since 2026-12-04 the band is Misha's
+   left-to-right blue gradient (503:563), from the comp blue to the deep
+   blue, started at the band blue, which is the comp blue darkened for AA:
+   the lines are 18px, so the comp's start would leave white at 4.10:1.
+   White on it is 4.51:1 at the left edge and 11.05:1 at the right, the
+   yellow icons 3.13:1 or better. */
 .strip {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   margin-top: var(--space-4);
   padding: var(--space-7) var(--space-6);
-  background: linear-gradient(115deg, var(--color-ink) 15%, var(--color-accent));
+  background: linear-gradient(90deg, var(--color-band-blue), var(--color-band-deep));
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-rest);
   color: var(--color-on-band);
@@ -3204,7 +3232,7 @@ button.fix-example-ill:focus-visible {
 }
 .case-study {
   --case-top: color-mix(in srgb, var(--case-accent) 80%, var(--color-ink));
-  --case-bottom: color-mix(in srgb, var(--case-accent) 58%, var(--color-ink));
+  --case-bottom: color-mix(in srgb, var(--case-top) 72.5%, var(--color-ink));
   --case-bar: calc(var(--space-9) + var(--space-3));
   padding-block: var(--space-9);
   scroll-margin-top: var(--header-height);
@@ -3265,7 +3293,7 @@ button.fix-example-ill:focus-visible {
 .case-study-work {
   margin-top: var(--space-6);
 }
-/* The number, on the accent surface (white on it 5.47:1 at worst). At
+/* The number, on the accent surface (white on it 5.11:1 at worst). At
    desktop widths it is a bar of a set height that pins under the header
    while the case scrolls beneath it, and the stage tucks up behind it so
    bar and screenshot read as one panel at rest. */

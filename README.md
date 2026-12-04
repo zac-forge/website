@@ -69,7 +69,7 @@ offers a prefilled mailto, so nothing is lost.
 | `RESEND_API_KEY` | Worker secret | Sends each submission to drew@zacforge.com through Resend. The sending domain must be verified in Resend first. |
 | `TURNSTILE_SECRET_KEY` | Worker secret | Verifies the Turnstile token on submit. Set it together with the site key below, or every submission fails the check. |
 | `VITE_TURNSTILE_SITE_KEY` | Build environment | Public Turnstile site key, baked into the form at build time. Without it the widget is not rendered. |
-| `CONTACT_TO`, `CONTACT_FROM` | Worker vars, optional | Override the recipient (default drew@zacforge.com) and the sender (default `ZAC Forge <site@zacforge.com>`). |
+| `CONTACT_TO`, `CONTACT_FROM` | Worker vars, optional | Override the recipient (default drew@zacforge.com) and the sender (default `ZAC Consulting <site@zacforge.com>`). |
 | `ANTHROPIC_API_KEY` | Unused | For the future chat assistant only. |
 
 Set a secret with `npx wrangler secret put RESEND_API_KEY` (add `--name website-v5-preview` for

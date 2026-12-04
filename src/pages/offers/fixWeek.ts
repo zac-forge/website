@@ -51,7 +51,7 @@ export const fixWeek: Offer = {
   navTitle: "The Fix",
   line: "Fixed in a week, or it's free.",
   summary: "One week. Start with what matters most.",
-  title: "Fix an AI-built website in one week, fixed price | ZAC Forge",
+  title: "Fix an AI-built website in one week, fixed price | ZAC Consulting",
   description:
     "One week, one agreed price. We fix the top problem on your Reality Check scorecard in your code and rank the rest. If it isn't fixed, it's free.",
   serviceName: "The Fix Week",

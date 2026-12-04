@@ -17,7 +17,7 @@ export const realityCheck: Offer = {
   menuTitle: "Reality Check",
   line: "Free senior review of your project",
   summary: "Send us what you built. We'll tell you straight.",
-  title: "Reality Check: free review of AI-built websites | ZAC Forge",
+  title: "Reality Check: free review of AI-built websites | ZAC Consulting",
   description:
     "A free senior review of your project for anything that's broken, AI or otherwise.",
   serviceName: "The Reality Check",

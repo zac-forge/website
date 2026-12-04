@@ -52,12 +52,20 @@ export type CaseStudy = {
    */
   images?: { base: string; alt: string }[];
   /**
-   * The case's one accent on /case-studies and the home card, a
-   * --color-hero-* token from the offer pages' set (already darkened for
-   * AA). Used for the number, which is large text, and for rules. Never for
-   * small text.
+   * The case's one colour on /case-studies and the home card. Since
+   * 2026-12-04 three of them are Misha's picks for the case cards
+   * (--color-case-*, 503:538 to 503:541); Calvary Chapel Conejo Valley keeps
+   * its purple, a --color-hero-* token from the offer pages' set. On the
+   * ground it colours the number, which is large text, and rules.
    */
   accent: string;
+  /**
+   * True where the accent is the card's surface as Misha drew it, so the
+   * card shows the colour itself (white on each is 5.11:1 or better).
+   * Without it the surface is the accent deepened with ink, as the purple
+   * card and the offer pages' panels are.
+   */
+  surface?: boolean;
 };
 
 /** Behind HAWAII_CARD until real before and after numbers exist. */
@@ -70,26 +78,6 @@ const HAWAII: CaseStudy = {
 };
 
 const LIVE: CaseStudy[] = [
-  {
-    slug: "calvary-chapel-conejo-valley",
-    client: "Calvary Chapel Conejo Valley",
-    industry: "Faith-based nonprofit",
-    status: "Live",
-    problem: "1,703 sermons from 2001 to 2026 sat on a hosted platform with no backup.",
-    built:
-      "We rescued the full archive, moved the audio to permanent public hosting, and rebuilt the site on a stack the church owns, for close to nothing a month.",
-    proof: ["All 70 old URLs still work."],
-    figure: "1,703",
-    figureCaption: "sermons saved",
-    product: { label: "Sermon archive and church website", href: "https://ccconejovalley.com" },
-    images: [
-      {
-        base: "/work/cccv",
-        alt: "The sunburst over the Conejo Valley, artwork from the Calvary Chapel Conejo Valley site",
-      },
-    ],
-    accent: "var(--color-hero-reality-check)",
-  },
   {
     slug: "heritage-global-partners",
     client: "Heritage Global Partners",
@@ -106,7 +94,26 @@ const LIVE: CaseStudy[] = [
     figureCaption: "in asset sales through the platform",
     product: { label: "HGP auction platform", href: "https://hgpauction.com" },
     images: [{ base: "/work/heritage-global", alt: "Screenshot of the hgpauction.com home page" }],
-    accent: "var(--color-hero-web-partner)",
+    accent: "var(--color-case-hgp)",
+    surface: true,
+  },
+  {
+    slug: "calvary-chapel-conejo-valley",
+    client: "Calvary Chapel Conejo Valley",
+    industry: "Faith-based nonprofit",
+    status: "Live",
+    problem: "1,703 sermons from 2001 to 2026 sat on a hosted platform with no backup.",
+    built:
+      "We rescued the full archive, moved the audio to permanent public hosting, and rebuilt the site on a stack the church owns, for close to nothing a month.",
+    proof: ["All 70 old URLs still work."],
+    figure: "1,703",
+    figureCaption: "sermons saved",
+    product: { label: "Sermon archive and church website", href: "https://ccconejovalley.com" },
+    // Misha, 2026-12-03 (503:564): "REAL SITE IMAGE Not just background".
+    // The top of ccconejovalley.com at 1440 by 900, captured 2026-12-04,
+    // source in design/case-sources/cccv-home-1440.webp.
+    images: [{ base: "/work/cccv-home", alt: "Calvary Chapel Conejo Valley home page" }],
+    accent: "var(--color-hero-reality-check)",
   },
   {
     slug: "legacy-studios",
@@ -134,7 +141,8 @@ const LIVE: CaseStudy[] = [
         alt: "Screenshot of the Legacy Studios U.S. Naval Academy official portraits site",
       },
     ],
-    accent: "var(--color-hero-fix)",
+    accent: "var(--color-case-legacy)",
+    surface: true,
   },
   {
     // Drew, 2026-11-13: the portal itself, built for Legal Access Alameda.
@@ -158,12 +166,30 @@ const LIVE: CaseStudy[] = [
         alt: "Disaster Legal Services California home page: Get Help Now, free legal help for survivors of California disasters.",
       },
     ],
-    accent: "var(--color-hero-accessibility)",
+    accent: "var(--color-case-dlsc)",
+    surface: true,
   },
 ];
 
-/** The cases in page order. The hidden hawaii.surf case leads when its flag is on. */
+/**
+ * The cases in page order: Heritage Global Partners, Calvary Chapel Conejo
+ * Valley, Legacy Studios, Disaster Legal Services California (Drew,
+ * 2026-12-04). Every list of the cases reads this array, so the order is the
+ * same everywhere. The hidden hawaii.surf case leads when its flag is on.
+ */
 export const CASE_STUDIES: CaseStudy[] = HAWAII_CARD ? [HAWAII, ...LIVE] : LIVE;
+
+/**
+ * The case's colour as CSS variables, for the home card and /case-studies.
+ * --case-accent always. --case-top, the surface's lighter end, only where
+ * the accent is the surface as drawn (`surface`). Elsewhere the stylesheet
+ * mixes it from the accent.
+ */
+export function caseColors(study: CaseStudy): Record<string, string> {
+  return study.surface
+    ? { "--case-accent": study.accent, "--case-top": study.accent }
+    : { "--case-accent": study.accent };
+}
 
 /** Industry and status on one line, as the cards set it. */
 export function caseMeta(study: CaseStudy): string {

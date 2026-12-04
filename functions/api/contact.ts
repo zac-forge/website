@@ -22,7 +22,7 @@ export interface ContactEnv {
 
 const DEFAULT_TO = "drew@zacforge.com";
 // The sending domain must be verified in Resend before this address works.
-const DEFAULT_FROM = "ZAC Forge <site@zacforge.com>";
+const DEFAULT_FROM = "ZAC Consulting <site@zacforge.com>";
 const BOOKING_URL = "https://cal.com/zacforge/20-min-chat";
 
 const LIMITS = { name: 200, email: 320, message: 5000, url: 500 } as const;
@@ -110,7 +110,7 @@ function page(status: number, title: string, inner: string): Response {
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex" />
-<title>${esc(title)} | ZAC Forge</title>
+<title>${esc(title)} | ZAC Consulting</title>
 <style>
   body { margin: 0; background: #EBEBEB; color: #000; font: 16px/1.4 Avenir, "Avenir Next", system-ui, sans-serif; }
   main { max-width: 568px; margin: 0 auto; padding: 96px 24px; }

@@ -3,17 +3,19 @@ import { Reveal } from "./Reveal";
 import { CountUp } from "./CountUp";
 import { ExperienceStrip } from "./LogoBand";
 import { BrowserFrame } from "./BrowserFrame";
-import { CASE_STUDIES, CASE_STUDIES_INTRO, CASE_STUDIES_PATH, CASE_LINK_LABEL, caseLinkName, caseMeta } from "../pages/caseStudies";
+import { CASE_STUDIES, CASE_STUDIES_INTRO, CASE_STUDIES_PATH, CASE_LINK_LABEL, caseColors, caseLinkName, caseMeta } from "../pages/caseStudies";
 import type { CaseStudy } from "../pages/caseStudies";
 
 /**
- * The bento's shapes, by position (design pass, 2026-11-22). Row one: a
- * narrow card, then the featured card, Heritage Global Partners, twice its
- * width with the largest number and screenshot. Row two: a wide card with
- * its copy beside two layered screenshots, then a narrow card. Reading
- * order is still the data's order.
+ * The bento's shapes, by position, after Misha's tile mock of 2026-12-03
+ * (503:536, 503:542, 503:544, 503:546), two rows of one height. Row one:
+ * the featured card, Heritage Global Partners, about two thirds, with the
+ * largest number and screenshot, then a narrow card (Drew, 2026-12-04: the
+ * featured card leads, where the mock has it second). Row two: a wide card,
+ * about 57%, with its copy beside two layered screenshots, then a narrow
+ * card. Reading order is the data's order.
  */
-const SHAPES = ["side", "featured", "wide", "side"];
+const SHAPES = ["featured", "side", "wide", "side"];
 
 /**
  * One media-led card. The case's accent, deepened with ink so white text
@@ -28,7 +30,7 @@ export function CaseCard({ study, index, shape }: { study: CaseStudy; index: num
   return (
     <article
       className={`proof-card proof-card--${shape ?? SHAPES[index] ?? "side"} reveal-item`}
-      style={{ "--case-accent": study.accent, "--i": index } as CSSProperties}
+      style={{ ...caseColors(study), "--i": index } as CSSProperties}
     >
       <div className="proof-card-copy">
         {study.figure ? (

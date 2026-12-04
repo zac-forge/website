@@ -11,7 +11,7 @@ export const brandSystem: Offer = {
   navTitle: "Brand system",
   summary: "Senior design turned into files your AI tools follow, so everything your team makes looks like you.",
   flagged: true,
-  title: "AI-Ready Brand System | ZAC Forge",
+  title: "AI-Ready Brand System | ZAC Consulting",
   description:
     "A brand system your AI tools follow. Senior design, turned into tokens, components, and kits so every page, post, and deck your team makes looks like you.",
   serviceName: "AI-Ready Brand System",

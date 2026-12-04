@@ -5,7 +5,7 @@ export const accessibility: Offer = {
   path: "/accessibility",
   navTitle: "Accessibility",
   line: "Works for everyone. Ready for the 2027 deadline.",
-  title: "Accessibility fixes for ADA Title II deadlines | ZAC Forge",
+  title: "Accessibility fixes for ADA Title II deadlines | ZAC Consulting",
   description:
     "Public agencies and HHS-funded health providers face accessibility deadlines in 2027 and 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it.",
   serviceName: "Accessibility",

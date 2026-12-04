@@ -1,4 +1,4 @@
-# ZAC Forge
+# ZAC Consulting
 
 > ZAC is a group of senior IT professionals who bring clarity and sanity to
 > AI. We use AI where it helps, and human experience and judgment where it
@@ -51,12 +51,12 @@ remotely with clients anywhere in the US.
 
 - [Case studies](https://zacforge.com/case-studies): every system below was
   built by our team and handed to the people who own it.
-- Calvary Chapel Conejo Valley: 1,703 sermons from 2001 to 2026 rescued from
-  a hosted platform with no backup, and the site rebuilt on a stack the
-  church owns. Live.
 - Heritage Global Partners: all web properties including hgpauction.com, with
   real-time auction creation from the sale floor. Live since 2010, with over
   $1 billion in assets sold through the platform.
+- Calvary Chapel Conejo Valley: 1,703 sermons from 2001 to 2026 rescued from
+  a hosted platform with no backup, and the site rebuilt on a stack the
+  church owns. Live.
 - Legacy Studios (Teddy Bear Portraits): a custom back end on WordPress and
   open source, with tablet point of sale on one central database, across 41
   states. The same platform runs separately branded portals for the US Naval

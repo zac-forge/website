@@ -20,7 +20,7 @@ const HOME_DESCRIPTION =
 
 export const HOME_META: PageMeta = {
   path: "/",
-  title: "ZAC Forge | AI made everyone an IT expert. It didn't make IT work.",
+  title: "ZAC Consulting | AI made everyone an IT expert. It didn't make IT work.",
   description: HOME_DESCRIPTION,
   ogTitle: "AI made everyone an IT expert. It didn't make IT work.",
   ogImage: `${SITE_URL}/og/home.jpg`,
@@ -30,7 +30,7 @@ export const HOME_META: PageMeta = {
  *  questions on the page, no new claims. */
 export const FAQ_META: PageMeta = {
   path: "/faq",
-  title: "FAQ: cost, ownership, and who does the work | ZAC Forge",
+  title: "FAQ: cost, ownership, and who does the work | ZAC Consulting",
   description:
     "What the Reality Check and the Fix cost, who does the work, how we use AI, who owns what we build, and what our accessibility fixes cover.",
   ogTitle: "FAQ: cost, ownership, and who does the work",
@@ -40,7 +40,7 @@ export const FAQ_META: PageMeta = {
 /** /about (Drew, 2026-11-18). Description is Drew's. */
 export const ABOUT_META: PageMeta = {
   path: "/about",
-  title: "About ZAC | ZAC Forge",
+  title: "About ZAC | ZAC Consulting",
   description: "Senior IT professionals who bring clarity and sanity to AI.",
   ogTitle: "About ZAC",
   ogImage: `${SITE_URL}/og/about.jpg`,
@@ -50,7 +50,7 @@ export const ABOUT_META: PageMeta = {
  *  are the handoff's: the description is the page's intro line. */
 export const CASE_STUDIES_META: PageMeta = {
   path: CASE_STUDIES_PATH,
-  title: "Case studies | ZAC Forge",
+  title: "Case studies | ZAC Consulting",
   description: CASE_STUDIES_INTRO,
   ogTitle: "Case studies",
   ogImage: `${SITE_URL}/og/case-studies.jpg`,
@@ -64,7 +64,7 @@ export const PAGES: PageMeta[] = [
     path: o.path,
     title: o.title,
     description: o.description,
-    ogTitle: o.title.replace(" | ZAC Forge", ""),
+    ogTitle: o.title.replace(" | ZAC Consulting", ""),
     ogImage: `${SITE_URL}/og${o.path}.jpg`,
   })),
   CASE_STUDIES_META,
@@ -72,11 +72,11 @@ export const PAGES: PageMeta[] = [
   ABOUT_META,
   // Served by functions/api/contact.ts after a form submission.
   ...[
-    { path: "/contact/thanks", title: "Thank you | ZAC Forge" },
-    { path: "/contact/not-sent", title: "Something went wrong | ZAC Forge" },
-    { path: "/contact/error", title: "Something is missing | ZAC Forge" },
+    { path: "/contact/thanks", title: "Thank you | ZAC Consulting" },
+    { path: "/contact/not-sent", title: "Something went wrong | ZAC Consulting" },
+    { path: "/contact/error", title: "Something is missing | ZAC Consulting" },
     // Written to dist/404.html; functions/worker.ts serves it with status 404.
-    { path: "/404", title: "Page not found | ZAC Forge" },
+    { path: "/404", title: "Page not found | ZAC Consulting" },
   ].map((p) => ({ ...p, description: HOME_DESCRIPTION, ogTitle: p.title, noindex: true })),
 ];
 

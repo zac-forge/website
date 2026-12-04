@@ -35,6 +35,11 @@
   --color-hero-ai-visibility: #E83E39;  /* The colour /ai-visibility's hero band fades to. Misha's value: white page name 4.97:1 at its lightest. */
   --color-hero-accessibility: #973B19;  /* The colour /accessibility's hero band fades to. Misha's value: white page name 6.38:1 at its lightest. */
   --color-hero-web-partner: #947A01;  /* The colour /web-partner's hero band fades to. Misha's #FDD41A gave the white page name 1.94:1, darkened to 4.52:1. */
+  --color-case-hgp: #316E9A;  /* Heritage Global Partners' case card surface and accent, Misha's pick of 2026-12-03, used as drawn. White on it 5.49:1. */
+  --color-case-legacy: #CF302C;  /* Legacy Studios' case card surface and accent, Misha's pick of 2026-12-03, used as drawn. White on it 5.11:1. */
+  --color-case-dlsc: #007300;  /* Disaster Legal Services California's case card surface and accent, Misha's pick of 2026-12-03, used as drawn. White on it 6.08:1. */
+  --color-fix-blue: #0074B0;  /* The outcome bars on the Things we've fixed cards and the guarantee line. Misha's #007EBF gave white 4.43:1, darkened to 5.09:1. On the ground it is 4.27:1, large text only. */
+  --color-band-deep: #113F5F;  /* The dark end of the credential band's gradient, which starts at band-blue (the comp's #2483C5 start gives white 4.10:1). White on it 11.05:1. */
 
   /* channel: RGB triples for translucent colour: rgb(var(--accent-rgb) / .2). Not a Figma concept. */
   --accent-rgb: 86 36 111;

@@ -9,10 +9,10 @@ import { Reveal } from "../components/Reveal";
 import { CountUp } from "../components/CountUp";
 import { BrowserFrame } from "../components/BrowserFrame";
 import { step } from "../lib/reveal";
-import { CASE_STUDIES, CASE_STUDIES_INTRO } from "./caseStudies";
+import { CASE_STUDIES, CASE_STUDIES_INTRO, caseColors } from "./caseStudies";
 import type { CaseStudy } from "./caseStudies";
 
-const accentStyle = (study: CaseStudy) => ({ "--case-accent": study.accent }) as CSSProperties;
+const accentStyle = (study: CaseStudy) => caseColors(study) as CSSProperties;
 
 /**
  * The results strip under the lead: the four numbers in one row, each a link

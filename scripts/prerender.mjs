@@ -34,7 +34,7 @@ if (!existsSync(ssrEntry)) {
 const { render, PAGES, canonical, schemaFor, SITE_NAME, OG_IMAGE } = await import(ssrEntry);
 const template = readFileSync(templatePath, "utf-8");
 
-for (const marker of ["<!--app-html-->", "<!--app-head-->", "<title>ZAC Forge</title>"]) {
+for (const marker of ["<!--app-html-->", "<!--app-head-->", "<title>ZAC Consulting</title>"]) {
   if (!template.includes(marker)) {
     console.error(`prerender: index.html is missing ${marker}`);
     process.exit(1);
@@ -84,7 +84,7 @@ for (const page of PAGES) {
     process.exit(1);
   }
   const html = template
-    .replace("<title>ZAC Forge</title>", `<title>${esc(page.title)}</title>`)
+    .replace("<title>ZAC Consulting</title>", `<title>${esc(page.title)}</title>`)
     .replace("<!--app-head-->", head(page))
     .replace(ROBOTS_INDEX, page.noindex ? '<meta name="robots" content="noindex, nofollow" />' : ROBOTS_INDEX)
     .replace("<!--app-html-->", appHtml);

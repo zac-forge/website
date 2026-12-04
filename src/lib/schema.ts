@@ -1,9 +1,9 @@
 /**
  * JSON-LD per route, server-rendered by scripts/prerender.mjs.
  *
- * Rules from docs/site-copy-v5.md: ProfessionalService for ZAC Forge, a
+ * Rules from docs/site-copy-v5.md: ProfessionalService for ZAC Consulting, a
  * Person for each principal from src/pages/team.ts (all three named since
- * 2026-11-18, Drew; Andrew is the founder), one Service per live offer with provider ZAC Forge (the Reality
+ * 2026-11-18, Drew; Andrew is the founder), one Service per live offer with provider ZAC Consulting (the Reality
  * Check, the Fix Week, AI Visibility, Accessibility and Performance, Web
  * Partner, and the Brand System once its flag is on), and FAQPage on each
  * offer page and on /faq (moved off the home page, 2026-11-17), matching the

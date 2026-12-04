@@ -69,7 +69,8 @@ export function FixExamples({ examples, first = 0 }: { examples: FixExample[]; f
   );
 }
 
-/** The guarantee, or any one-line promise, as a full-width type statement. */
+/** The guarantee, or any one-line promise, as one centred line in the Fix
+ *  blue, a step above the cards' heading (Misha's mock, 503:552). */
 export function Statement({ children }: { children: React.ReactNode }) {
   return <p className="fix-guarantee">{children}</p>;
 }
