@@ -294,7 +294,7 @@ function BlockSection({ block, alt }: { block: Block; alt: boolean }) {
           </Reveal>
           {block.statement ? (
             <Reveal>
-              <Statement>{block.statement}</Statement>
+              <Statement terms={block.statementTerms}>{block.statement}</Statement>
             </Reveal>
           ) : null}
         </div>

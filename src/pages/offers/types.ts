@@ -53,8 +53,9 @@ export type Block =
       dates: { group: number; who: string; date: string; iso: string }[];
       note?: TitledItem;
     })
-  /** The home page's before-and-after cards, then a full-width statement. */
-  | (Frame & { kind: "examples"; items: FixExample[]; statement?: string });
+  /** The home page's before-and-after cards, then a full-width statement,
+   *  and its terms as a body text line under it. */
+  | (Frame & { kind: "examples"; items: FixExample[]; statement?: string; statementTerms?: string });
 
 export type Faq = { question: string; answer: string };
 

@@ -136,10 +136,11 @@ export const fixWeek: Offer = {
     {
       heading: FIX_EXAMPLES_HEADING,
       // The home page's before-and-after cards at full length, then the
-      // guarantee as the full-width statement.
+      // guarantee as the full-width statement, its terms on a line below.
       kind: "examples",
       items: FIX_EXAMPLES.map(split),
-      statement: `${FIX_GUARANTEE} ${FIX_GUARANTEE_TERMS}`,
+      statement: FIX_GUARANTEE,
+      statementTerms: FIX_GUARANTEE_TERMS,
     },
   ],
   faq: [

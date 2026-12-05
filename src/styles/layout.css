@@ -660,6 +660,17 @@ body:has(.subpage-hero) .site-header:not([data-scrolled="true"]):not(:has(.site-
   text-wrap: balance;
   color: var(--color-fix-blue);
 }
+/* The guarantee's terms: their own line under it, in the body text style,
+   centred (Drew, 2026-12-04). */
+.fix-guarantee-terms {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  text-align: center;
+  text-wrap: balance;
+  color: var(--color-text);
+}
 /* "Things we've fixed": three before-and-after cards (design pass,
    2026-11-22). Each is an illustration panel, a category chip, what was
    wrong, and the outcome band on the Fix blue (white on it 5.09:1). The

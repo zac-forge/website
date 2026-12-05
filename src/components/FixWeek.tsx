@@ -51,9 +51,7 @@ export function FixWeek() {
         </Reveal>
 
         <Reveal>
-          <Statement>
-            {FIX_GUARANTEE} {FIX_GUARANTEE_TERMS}
-          </Statement>
+          <Statement terms={FIX_GUARANTEE_TERMS}>{FIX_GUARANTEE}</Statement>
         </Reveal>
 
         <Reveal stagger className="fix-scope">

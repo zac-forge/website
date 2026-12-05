@@ -70,7 +70,14 @@ export function FixExamples({ examples, first = 0 }: { examples: FixExample[]; f
 }
 
 /** The guarantee, or any one-line promise, as one centred line in the Fix
- *  blue, a step above the cards' heading (Misha's mock, 503:552). */
-export function Statement({ children }: { children: React.ReactNode }) {
-  return <p className="fix-guarantee">{children}</p>;
+ *  blue, a step above the cards' heading (Misha's mock, 503:552). `terms`,
+ *  when given, is its own line under it in the body text style (Drew,
+ *  2026-12-04). */
+export function Statement({ children, terms }: { children: React.ReactNode; terms?: React.ReactNode }) {
+  return (
+    <>
+      <p className="fix-guarantee">{children}</p>
+      {terms ? <p className="fix-guarantee-terms">{terms}</p> : null}
+    </>
+  );
 }
