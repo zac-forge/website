@@ -105,7 +105,7 @@ const LIVE: CaseStudy[] = [
     problem: "1,703 sermons from 2001 to 2026 sat on a hosted platform with no backup.",
     built:
       "We rescued the full archive, moved the audio to permanent public hosting, and rebuilt the site on a stack the church owns, for close to nothing a month.",
-    proof: ["All 70 old URLs still work."],
+    proof: ["All 70 old URLs still work. No broken links, nothing lost in search."],
     figure: "1,703",
     figureCaption: "sermons saved",
     product: { label: "Sermon archive and church website", href: "https://ccconejovalley.com" },
