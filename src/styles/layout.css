@@ -945,11 +945,13 @@ button.fix-example-ill:focus-visible {
 .proof-card--wide .proof-card-figure-value {
   font-size: calc(var(--text-hero) * 0.8);
 }
+/* The number, then its caption on its own line below, at every width, here
+   and on the case number bars (Drew, 2026-12-04). */
 .proof-card-figure {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-3);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
   margin: 0;
   font-family: var(--font-display);
   font-weight: var(--weight-bold);
@@ -3287,7 +3289,7 @@ button.fix-example-ill:focus-visible {
 .case-study {
   --case-top: color-mix(in srgb, var(--case-accent) 80%, var(--color-ink));
   --case-bottom: color-mix(in srgb, var(--case-top) 72.5%, var(--color-ink));
-  --case-bar: calc(var(--space-9) + var(--space-3));
+  --case-bar: calc(var(--space-9) + var(--space-6));
   padding-block: var(--space-9);
   scroll-margin-top: var(--header-height);
   color: var(--color-ink);
@@ -3355,9 +3357,9 @@ button.fix-example-ill:focus-visible {
   position: relative;
   z-index: 3;
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-4);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
   margin: 0;
   padding: var(--space-5) var(--space-6);
   background: var(--case-top);
@@ -3490,8 +3492,7 @@ button.fix-example-ill:focus-visible {
   .case-study-figure {
     position: sticky;
     top: calc(var(--header-height) - var(--space-3) + var(--space-2));
-    flex-wrap: nowrap;
-    align-items: center;
+    justify-content: center;
     height: var(--case-bar);
     padding-block: 0;
     border-radius: var(--radius-card);
