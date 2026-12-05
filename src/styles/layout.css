@@ -1517,6 +1517,47 @@ button.fix-example-ill:focus-visible {
     height: var(--space-7);
   }
 }
+/* Web Partner alone in the Partner section (2026-12-04): its tile the full
+   width at every size, its art still beside the words above 760px. */
+.fix-grid--solo {
+  grid-template-columns: minmax(0, 1fr);
+}
+.fix-grid--solo .fix--lead {
+  grid-column: 1 / -1;
+  grid-row: auto;
+}
+/* The offer tiles off the band, in the home Fix section (2026-12-04): each
+   tile lays its usual tint over the band blue and takes the band's white,
+   so it reads as it does on the band (white 5.73:1 at the lightest). */
+.fix-scope {
+  margin-top: var(--space-8);
+}
+.fix-scope .fix-grid {
+  margin-top: var(--space-5);
+}
+.fix-grid--ground .fix {
+  color: var(--color-on-band);
+  background:
+    linear-gradient(160deg, rgb(var(--black-rgb) / 0.14), rgb(var(--black-rgb) / 0.3)),
+    var(--color-band-blue);
+  border-color: transparent;
+}
+.fix-grid--ground .btn-secondary {
+  color: var(--color-on-band);
+  border-color: var(--color-on-band);
+}
+.fix-grid--ground .fix .btn-secondary:hover {
+  color: var(--color-text);
+  border-color: var(--color-surface);
+}
+.fix-grid--ground :focus-visible {
+  outline-color: currentColor;
+}
+@media (max-width: 900px) {
+  .fix-grid--ground[data-count="3"] .fix:last-child {
+    grid-column: 1 / -1;
+  }
+}
 
 /* ------------------------------------------------------------- Step row */
 /* FlowRow.tsx. The home How we work section that used it was removed on
@@ -2477,7 +2518,7 @@ button.fix-example-ill:focus-visible {
 }
 
 /* Tiles (2026-11-22): the icon over the words, three to a row, and a last
-   row of two when there are five. */
+   row of two when there are five. Four sit two by two (2026-12-04). */
 .icon-list--tiles {
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--space-4);
@@ -2493,7 +2534,8 @@ button.fix-example-ill:focus-visible {
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-rest);
 }
-.icon-list--tiles[data-count="5"] li:nth-child(n + 4) {
+.icon-list--tiles[data-count="5"] li:nth-child(n + 4),
+.icon-list--tiles[data-count="4"] li {
   grid-column: span 3;
 }
 .icon-list--tiles .icon-list-icon {
@@ -2646,7 +2688,8 @@ button.fix-example-ill:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .icon-list--tiles li,
-  .icon-list--tiles[data-count="5"] li:nth-child(n + 4) {
+  .icon-list--tiles[data-count="5"] li:nth-child(n + 4),
+  .icon-list--tiles[data-count="4"] li {
     grid-column: auto;
   }
   .icon-list--tiles[data-count="5"] li:last-child {

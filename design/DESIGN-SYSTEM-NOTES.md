@@ -181,6 +181,8 @@ Screenshots before and after: `design/review/2026-12-04-misha-picks/`.
 - `motion.*` durations and easing, carried from v3.
 - The secondary (outlined) button, the text link, and the footer.
 
+- **Home Fix and Partner, 2026-12-04 (Drew, for Misha to revise).** Partner keeps only the Web Partner tile, full width (`.fix-grid--solo`). The AI Visibility, Platform Escape, and Accessibility tiles moved, text and links unchanged, into the home Fix section under "What a week can fix", below the guarantee. Off the band, each tile lays its usual black tint over `--color-band-blue` (`.fix-grid--ground`), so it looks as it did on the band. The guarantee's centred line now carries its terms as a second sentence. On /accessibility, "What we test" has four tiles, set two by two (`data-count="4"`).
+
 ### 2026-11-13 extensions
 
 - **Desktop type floor.** At 1024px and wider, body and caption text

@@ -88,7 +88,7 @@ const LIVE: CaseStudy[] = [
     problem: "The site kept crashing under load.",
     built:
       "A new design system, new site architecture and code on an up-to-date WordPress, and a custom server environment built for the load.",
-    proof: ["Stable since launch, without interruption."],
+    proof: ["Stable for over 10 years."],
     homeProof: false,
     figure: "$1B+",
     figureCaption: "in asset sales through the platform",

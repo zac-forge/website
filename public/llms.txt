@@ -19,8 +19,8 @@ remotely with clients anywhere in the US.
 - [The Reality Check](https://zacforge.com/reality-check): a free senior
   review of your project for anything that's broken, AI or otherwise, against
   5 questions: does it work, is it fast, can everyone use it, can anyone find
-  it, does it look like you. A prioritized report of what's broken and how to
-  fix it.
+  it, does it look like you. A prioritized scorecard of what's broken and how
+  to fix it.
 - [The Fix](https://zacforge.com/fix-week): the Fix Week, one week, one agreed
   price. The top item on the Reality Check scorecard resolved in the client's code, a
   design review of the screen that looks most machine-made, and a ranked list of
@@ -30,8 +30,8 @@ remotely with clients anywhere in the US.
 ## Services
 
 - [AI Visibility](https://zacforge.com/ai-visibility): starts with the free
-  Reality Check, which asks ChatGPT, Google, and Perplexity the questions
-  customers ask and shows who gets named. Then the work, quoted from the
+  Reality Check, which asks ChatGPT, Google, Perplexity, and Claude the
+  questions customers ask and shows who gets named. Then the work, quoted from the
   check: crawler access, structured data, answer pages, and third-party
   mentions, in order of impact. Then the same questions tracked every month as
   part of a Web Partner plan.

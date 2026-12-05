@@ -16,7 +16,7 @@ export type PageMeta = {
 
 /** The hero of Drew's copy handoff of 2026-11-18: headline and subline. */
 const HOME_DESCRIPTION =
-  "AI made everyone an IT expert. It didn't make IT work. We bring clarity and sanity. Start with a free senior review of your project.";
+  "AI made everyone an IT expert. It didn't make IT work. Senior IT help for businesses without a tech team, especially healthcare practices. We check it, fix it, and stay on call.";
 
 export const HOME_META: PageMeta = {
   path: "/",

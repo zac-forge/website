@@ -42,12 +42,23 @@ export function LogoBand({
 }
 
 /**
- * The credibility strip, MB11 388:1867 to 388:1871, in the comp's order and
- * words. The HIPAA line drops the comp's year count (Drew, 2026-11-12), per
+ * The credibility strip, MB11 388:1867 to 388:1871, in the comp's words, the
+ * HIPAA line moved first (Drew, 2026-12-04), the rest in the comp's order. The HIPAA line drops the comp's year count (Drew, 2026-11-12), per
  * the no-year-counts rule. Each line is split around its anchor, which sets
  * bold (design pass, 2026-11-22), and carries a line icon drawn in code.
  */
 const EXPERIENCE: { before?: string; anchor: string; after?: string; icon: React.ReactNode }[] = [
+  {
+    anchor: "HIPAA",
+    after: "-regulated healthcare systems",
+    // A shield with a cross.
+    icon: (
+      <>
+        <path d="M12 2.5l7.5 3v5.4c0 4.6-3 8.5-7.5 10.6-4.500-2.1-7.500-6-7.500-10.600V5.500z" />
+        <path d="M12 8.6v6M9 11.600h6" />
+      </>
+    ),
+  },
   {
     before: "Accessibility under ",
     anchor: "IBM.com",
@@ -82,17 +93,6 @@ const EXPERIENCE: { before?: string; anchor: string; after?: string; icon: React
         <path d="M21.5 12a9.5 9.5 0 1 1-3-6.9" />
         <path d="M21.5 3.2v4.4h-4.4" />
         <path d="M12 7.2V12l3.2 2" />
-      </>
-    ),
-  },
-  {
-    anchor: "HIPAA",
-    after: "-regulated healthcare systems",
-    // A shield with a cross.
-    icon: (
-      <>
-        <path d="M12 2.5l7.5 3v5.4c0 4.6-3 8.5-7.5 10.6-4.500-2.1-7.500-6-7.500-10.600V5.500z" />
-        <path d="M12 8.6v6M9 11.600h6" />
       </>
     ),
   },

@@ -16,7 +16,7 @@ import type { Offer, FixExample } from "./types";
  * 2026-11-22). This page shows every sentence. The home intro and this page's
  * are the same line.
  */
-const FIX_LEAD = "One week, one set budget, aimed at the top items from your Reality Check";
+const FIX_LEAD = "One week, one set price, aimed at the top item on your Reality Check";
 type Sentence = { text: string; side: "problem" | "outcome"; home: boolean };
 const FIX_EXAMPLES: Sentence[][] = [
   [
@@ -31,7 +31,7 @@ const FIX_EXAMPLES: Sentence[][] = [
   ],
   [
     { text: "Small businesses came to us with little or no SEO strategy.", side: "problem", home: true },
-    { text: "We got them ranked and pulling traffic within 90 days.", side: "outcome", home: true },
+    { text: "We got them ranked.", side: "outcome", home: true },
   ],
 ];
 const split = (sentences: Sentence[]): FixExample => ({
@@ -40,6 +40,11 @@ const split = (sentences: Sentence[]): FixExample => ({
 });
 const FIX_EXAMPLES_HEADING = "Things we've fixed";
 export const FIX_GUARANTEE = "If it isn't fixed, it's free.";
+/** The line that follows the guarantee wherever it is shown (Drew, 2026-12-04). */
+export const FIX_GUARANTEE_TERMS = 'On day 1 we agree in writing what "fixed" means.';
+/** "What a week can fix": the /fix-week block, and the home Fix section's
+ *  row of offer tiles under the same heading (Drew, 2026-12-04). */
+export const FIX_SCOPE_HEADING = "What a week can fix";
 export const FIX_HOME = {
   intro: `${FIX_LEAD}.`,
   examplesHeading: FIX_EXAMPLES_HEADING,
@@ -76,15 +81,15 @@ export const fixWeek: Offer = {
     // of the steps the family order opens with. A title links to its offer's
     // page where the offer has one.
     {
-      heading: "What a week can fix",
+      heading: FIX_SCOPE_HEADING,
       kind: "titled",
       view: "list",
       items: [
         { title: "[Accessibility](/accessibility).", body: "Your site brought to WCAG 2.1 AA and tested by hand." },
-        { title: "Speed and security.", body: "Faster pages, closed security holes, backups that work." },
-        { title: "[Platform Escape](/platform-escape).", body: "A simple site moved off WordPress or Wix, every link kept." },
-        { title: "[AI visibility](/ai-visibility).", body: "Found when your customers ask ChatGPT or Google." },
-        { title: "Brand refresh.", body: "The screen that looks most AI-made, redesigned by our design principal." },
+        { title: "Speed & Security.", body: "Faster pages, closed security holes, backups that work." },
+        { title: "[Platform Escape](/platform-escape).", body: "A simple site moved off WordPress or Wix. Every URL kept or redirected." },
+        { title: "[AI Visibility](/ai-visibility).", body: "Found when your customers ask ChatGPT or Google." },
+        { title: "Brand Refresh.", body: "The screen that looks most AI-made, redesigned by our design principal." },
       ],
     },
     {
@@ -128,22 +133,13 @@ export const fixWeek: Offer = {
         "Take another item off the list, move to Web Partner, or stop there. The list is yours.",
       ],
     },
-    // The home page's Rescue card, moved here word for word when the home
-    // Partner section went from six cards to four (pass 1 handoff, 2026-11-22).
-    {
-      heading: "Rescue",
-      kind: "paragraphs",
-      items: [
-        "Finish what AI started and make it safe to run.",
-      ],
-    },
     {
       heading: FIX_EXAMPLES_HEADING,
       // The home page's before-and-after cards at full length, then the
       // guarantee as the full-width statement.
       kind: "examples",
       items: FIX_EXAMPLES.map(split),
-      statement: FIX_GUARANTEE,
+      statement: `${FIX_GUARANTEE} ${FIX_GUARANTEE_TERMS}`,
     },
   ],
   faq: [

@@ -5,7 +5,7 @@ export const accessibility: Offer = {
   path: "/accessibility",
   navTitle: "Accessibility",
   line: "Works for everyone. Ready for 2027 and 2028.",
-  title: "Accessibility fixes for ADA Title II deadlines | ZAC Consulting",
+  title: "Website accessibility for healthcare practices: 2027 and 2028 deadlines | ZAC Consulting",
   description:
     "If your practice takes Medicare or Medicaid, your website has a federal accessibility deadline in 2027 or 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it.",
   serviceName: "Accessibility",
@@ -18,8 +18,8 @@ export const accessibility: Offer = {
   accent: "var(--color-offer-accessibility)",
   heroAccent: "var(--color-hero-accessibility)",
   cardIcon: "/art/subpage/subpage-icon-accessibility.svg",
-  eyebrow: "ACCESSIBILITY AND PERFORMANCE",
-  h1: "Accessibility and performance, corrected in the code.",
+  eyebrow: "ACCESSIBILITY",
+  h1: "Accessibility, fixed in the code.",
   subline: "Question 3 on our free [Reality Check](/reality-check) shows where you stand.",
   intro: [
     "If your practice takes Medicare or Medicaid, your website has a federal accessibility deadline in 2027 or 2028, depending on your size. Public agencies have them too. We test your site by hand, fix the code to WCAG 2.1 AA, and document what we did. We don't sell a scan or a widget.",
@@ -38,24 +38,22 @@ export const accessibility: Offer = {
         { title: "The re-check.", body: "Each quarter if you want it, as part of a Web Partner plan." },
       ],
       outro: [
-        "How long it takes depends on the size of the site. If your date is in 2027, start with the free check now, so you know the size of the job.",
+        "The Accessibility Fix covers your key pages and forms in one week. Bigger sites are quoted as a project. If your date is in 2027, start with the free check now, so you know the size of the job.",
       ],
     },
     {
       heading: "What we test",
       kind: "bullets",
-      // A grid of five tiles, an icon each, in the order of the items.
+      // A grid of tiles, an icon each, in the order of the items.
       view: "tiles",
-      icons: ["keyboard", "reader", "contrast", "landmarks", "speed"],
+      icons: ["keyboard", "reader", "contrast", "landmarks"],
       intro: ["Scanners catch some problems and miss others. We run them, then test by hand."],
       items: [
         "Keyboard only: every menu, carousel, and form, with no mouse",
         "Screen readers: VoiceOver and NVDA",
         "Color contrast and text size",
         "Labels, headings, and landmarks, the signposts a screen reader follows",
-        "Speed: page weight, third-party scripts, and Core Web Vitals",
       ],
-      outro: ["Speed is on this page because we fix both in the same pass through your code."],
     },
     {
       heading: "What you get",
@@ -91,7 +89,9 @@ export const accessibility: Offer = {
     {
       heading: "Who has a deadline",
       // The four dates as date cards on a 2027 to 2028 timeline (Drew,
-      // 2026-11-22). `dates` is in date order and is rendered in that order.
+      // 2026-11-22). `dates` is rendered in its order: within each year, health
+      // care first, then state and local government (Drew, 2026-12-04), so
+      // 2027 and 2028 each read May before April.
       // Every string is the copy as written: a date line was "who: date",
       // and `tag` is the rule's name from its group's title, shown on each
       // card so a card read alone still says which rule it belongs to.
@@ -99,21 +99,21 @@ export const accessibility: Offer = {
       intro: ["Two federal rules set the same standard for websites and mobile apps: WCAG 2.1 Level AA."],
       groups: [
         {
-          tag: "ADA Title II",
-          title: "State and local government (ADA Title II)",
-          body: "Cities, counties, public schools and colleges, public hospitals, libraries, transit agencies, and special districts.",
-        },
-        {
           tag: "Section 504",
           title: "Health care (Section 504, HHS)",
           body: "Hospitals, clinics, health centers, and practices that receive funding from the US Department of Health and Human Services.",
         },
+        {
+          tag: "ADA Title II",
+          title: "State and local government (ADA Title II)",
+          body: "Cities, counties, public schools and colleges, public hospitals, libraries, transit agencies, and special districts.",
+        },
       ],
       dates: [
-        { group: 0, who: "Population of 50,000 or more:", date: "April 26, 2027", iso: "2027-04-26" },
-        { group: 1, who: "15 or more employees:", date: "May 11, 2027", iso: "2027-05-11" },
-        { group: 0, who: "Under 50,000, and special districts:", date: "April 26, 2028", iso: "2028-04-26" },
-        { group: 1, who: "Fewer than 15 employees:", date: "May 10, 2028", iso: "2028-05-10" },
+        { group: 0, who: "15 or more employees:", date: "May 11, 2027", iso: "2027-05-11" },
+        { group: 1, who: "Population of 50,000 or more:", date: "April 26, 2027", iso: "2027-04-26" },
+        { group: 0, who: "Fewer than 15 employees:", date: "May 10, 2028", iso: "2028-05-10" },
+        { group: 1, who: "Under 50,000, and special districts:", date: "April 26, 2028", iso: "2028-04-26" },
       ],
       note: {
         title: "Vendors",

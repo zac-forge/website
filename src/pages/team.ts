@@ -25,7 +25,7 @@ export const TEAM: TeamMember[] = [
     name: "Andrew Johnston",
     role: "Founder, Principal",
     bio: [
-      "25 years building for the web, across startups, his own agency and IBM, where he was one of two developers who built the code base later rolled out across ibm.com worldwide. He leads every ZAC engagement, start to finish.",
+      "He built for the web at startups, his own agency, and IBM, where he was a lead developer for IBM.com North America. He leads every ZAC engagement, start to finish.",
     ],
   },
   {

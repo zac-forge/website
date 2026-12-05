@@ -162,6 +162,8 @@ export function ContactForm() {
 
       {TURNSTILE_SITE_KEY ? <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} /> : null}
 
+      <p className="contact-alt contact-reply">Andrew replies within one business day. Your scorecard follows in a few days.</p>
+
       <div className="cta-row contact-actions">
         <Magnetic>
           <button className="btn btn-primary" type="submit" aria-busy={sending || undefined}>

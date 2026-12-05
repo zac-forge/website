@@ -31,7 +31,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="hero-body copy hero-stage" style={step(2)}>
-            We bring clarity and sanity. Start with a free senior review of your project.
+            Senior IT help for businesses without a tech team, especially healthcare practices. We check it, fix it, and stay on call.
           </p>
           <div className="cta-row hero-stage" style={step(3)}>
             <Magnetic>

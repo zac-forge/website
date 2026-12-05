@@ -7,7 +7,7 @@ import type { Offer } from "./types";
  * of the third. Held here so home and /reality-check read one source.
  */
 const RC_WHAT = "A senior review of your project for anything that's broken, AI or otherwise.";
-const RC_REPORT = "You get a prioritized report of what's broken and how to fix it. It's free.";
+const RC_REPORT = "You get a prioritized scorecard of what's broken and how to fix it. It's free.";
 export const RC_HOME_INTRO = [RC_WHAT, RC_REPORT];
 
 /** Copy from docs/site-copy-v5.md, "/reality-check". */
@@ -22,7 +22,7 @@ export const realityCheck: Offer = {
     "A free senior review of your project for anything that's broken, AI or otherwise.",
   serviceName: "The Reality Check",
   serviceDescription:
-    "A free senior review of a project for anything that's broken, AI or otherwise, against 5 questions: does it work, is it fast, can everyone use it, can anyone find it, does it look like you. A prioritized report of what's broken and how to fix it.",
+    "A free senior review of a project for anything that's broken, AI or otherwise, against 5 questions: does it work, is it fast, can everyone use it, can anyone find it, does it look like you. A prioritized scorecard of what's broken and how to fix it.",
   heroTitle: "Reality Check",
   heroIcon: { src: "/art/subpage/subpage-icon-reality-check.svg", width: 49, height: 48 },
   accent: "var(--color-offer-reality-check)",
@@ -69,7 +69,7 @@ export const realityCheck: Offer = {
         },
         {
           title: "Can anyone find it?",
-          body: "What ChatGPT, Google, and Perplexity say when a customer asks for someone like you.",
+          body: "What ChatGPT, Google, Perplexity, and Claude say when a customer asks for someone like you.",
         },
         {
           title: "Does it look like you?",
@@ -89,7 +89,7 @@ export const realityCheck: Offer = {
     {
       question: "Is it automated?",
       answer:
-        "No. Tools measure speed and accessibility. People read the results, test the sign-in, ask ChatGPT the questions your customers ask, and look at the design.",
+        "Partly. Tools measure speed and accessibility. People read the results, test the sign-in, ask ChatGPT the questions your customers ask, and look at the design.",
     },
     {
       question: "What can you check?",

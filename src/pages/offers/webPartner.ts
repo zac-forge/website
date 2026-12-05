@@ -9,7 +9,7 @@ export const webPartner: Offer = {
   title: "Web Partner: senior website care, month to month | ZAC Consulting",
   // Quoted the old home card line, so it takes the new card copy (2026-11-18).
   description:
-    "A flexible team of senior IT professionals who work alongside yours. As much or as little as you need. Month to month, no strings.",
+    "Senior IT help that stays on call. As much or as little as you need. Month to month, 30 days' notice to leave.",
   serviceName: "Web Partner",
   serviceDescription:
     "Ongoing senior care: updates, backups, monitoring, change requests, one improvement a month, and visibility tracking. Not a maintenance plan.",
@@ -22,18 +22,17 @@ export const webPartner: Offer = {
   h1: "Keep it fixed. Make it better.",
   // Drew's copy handoff of 2026-11-18.
   intro: [
-    "A flexible team of senior IT professionals who work alongside yours. As much or as little as you need.",
+    "Senior IT help that stays on call. As much or as little as you need.",
     "It's for businesses that need more than a quick fix or a review: maintenance, security and accessibility, kept up over the long term.",
     "Design too. We can turn your brand into a design system that your team and your AI tools build from, so what gets made stays on brand. And a senior designer is there when you need a sanity check.",
-    "Month to month, or longer if you want. No strings.",
+    "Month to month, or longer if you want. 30 days' notice to leave.",
   ],
-  // Set as shared callouts since the text cut of 2026-11-22 (Drew): the
-  // mechanic line under the intro, and the clients line as the page's proof,
-  // its first sentence set large. Both word for word.
+  // Set as a shared callout since the text cut of 2026-11-22 (Drew): the
+  // mechanic line under the intro, word for word. The clients line that was
+  // the page's proof was cut on 2026-12-04 (Drew), with the "Two levels" block.
   introCallouts: [
     "Having us on call is like having a mechanic you trust, but for your tech. If your nephew's vibe-coded CRM breaks and you lose your customer data, it would be nice to have a number to call.",
   ],
-  proofStat: ["Clients tend to stay.", "One for more than 10 years, another for more than five, many for two to five."],
   blocks: [
     {
       heading: "Every plan includes",
@@ -44,28 +43,15 @@ export const webPartner: Offer = {
         "Uptime and security monitoring",
         "A monthly allowance of change requests, agreed when we scope your plan",
         "One improvement each month that you didn't have to ask for",
-        "A monthly check of how often ChatGPT, Google, and Perplexity name you",
-      ],
-    },
-    {
-      heading: "Two levels",
-      kind: "titled",
-      items: [
-        {
-          title: "Web Partner.",
-          body: "Everything above, with replies within 2 business days.",
-        },
-        {
-          title: "Web Partner Plus.",
-          body: "Everything above, plus a larger allowance of change requests, competitor tracking, 2 new or updated pages a month that answer your customers' questions, a quarterly accessibility and performance re-check, a monthly call, and next-business-day replies.",
-        },
+        "A monthly check of how often ChatGPT, Google, Perplexity, and Claude name you",
+        "Replies within 2 business days",
       ],
     },
     {
       heading: "How it starts",
       kind: "paragraphs",
       items: [
-        "Web Partner usually follows a Fix Week, so we already know your site. Every project includes 30 days of care first: we monitor and maintain the work we did, at no charge.",
+        "Web Partner follows a Fix, so we already know your site. Every project includes 30 days of care first: we monitor and maintain the work we did, at no charge.",
       ],
     },
   ],

@@ -16,7 +16,7 @@ export const platformEscape: Offer = {
     "Think WordPress. A lot of simple business sites are on it because it's easy to update, but it's overkill, and it costs them in maintenance, security and speed.",
   title: "Platform Escape: off WordPress or Wix, onto something you own | ZAC Consulting",
   description:
-    "We move you to a lean setup you own: cheaper to run, faster, safer, easier to find in search. You can still make your own simple updates.",
+    "We move simple sites off WordPress or Wix onto a lean setup you own. Every URL kept, faster on mobile, lower hosting cost, simple updates you can make yourself.",
   serviceName: "Platform Escape",
   serviceDescription:
     "Moves simple business sites off WordPress or Wix onto a lean setup the business owns: cheaper to run, faster, safer, easier to find in search, with simple updates the owner can still make.",
@@ -33,10 +33,10 @@ export const platformEscape: Offer = {
       heading: "What you get",
       kind: "bullets",
       items: [
-        "Lower running costs",
-        "Better security",
-        "A faster site",
-        "Better search visibility",
+        "Every URL kept or redirected",
+        "Every form tested",
+        "Faster on mobile than before",
+        "Lower monthly hosting cost",
         "Simple updates you can make yourself",
       ],
     },

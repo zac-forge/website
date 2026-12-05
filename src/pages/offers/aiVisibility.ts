@@ -11,7 +11,7 @@ export const aiVisibility: Offer = {
   tileLine: `${AI_LINE}. No promises.`,
   // The home card's lines (2026-11-18).
   summary:
-    "Does your business show up when people ask ChatGPT, Claude or Grok? We set your site up so AI can find it and name it. No promises.",
+    "Does your business show up when people ask ChatGPT, Google, Perplexity, or Claude? We set your site up so AI can find it and name it. No promises.",
   title: "AI Visibility: get named by ChatGPT and Google AI | ZAC Consulting",
   description:
     "Find out whether ChatGPT, Google, Perplexity, and Claude recommend your business or your competitors, and what to fix first.",
@@ -29,8 +29,8 @@ export const aiVisibility: Offer = {
     "Question 4 on our free [Reality Check](/reality-check) tells you whether you have this problem. This page is the fix.",
   // Drew's copy handoff of 2026-11-18. "No promises." is deliberate.
   intro: [
-    "Does your business show up when people ask ChatGPT, Claude or Grok?",
-    "We set your site up so AI can find it and name it. No promises. It's a moving target. But you need a strategy, and it matters more every month.",
+    "Does your business show up when people ask ChatGPT, Google, Perplexity, or Claude?",
+    "We set your site up so AI can find it and name it. No promises. It's a moving target. But you need a strategy.",
   ],
   blocks: [
     {
@@ -39,7 +39,7 @@ export const aiVisibility: Offer = {
       items: [
         {
           title: "Reality Check.",
-          body: "We ask ChatGPT, Google, and Perplexity the questions your customers ask and show you who gets named. Free.",
+          body: "We ask ChatGPT, Google, Perplexity, and Claude the questions your customers ask and show you who gets named. Free.",
         },
         {
           title: "The work.",
