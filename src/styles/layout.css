@@ -941,7 +941,7 @@ button.fix-example-ill:focus-visible {
   justify-content: center;
   padding-right: var(--space-4);
 }
-/* Sized so "41 states" holds one line beside the screenshots. */
+/* Sized so the figure holds one line beside the screenshots. */
 .proof-card--wide .proof-card-figure-value {
   font-size: calc(var(--text-hero) * 0.8);
 }

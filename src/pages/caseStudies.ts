@@ -126,7 +126,8 @@ const LIVE: CaseStudy[] = [
       // (the USNA and USMA portal links stay) and the proof's second sentence.
       "A custom back end on WordPress and open source, with tablet point of sale on one central database so parents bought photos the same day. Then we handed the keys back.",
     proof: ["The client reported support calls dropped by over 90%."],
-    figure: "41 states",
+    figure: "41",
+    figureCaption: "states",
     product: { label: "School and academy photo platform", href: "https://teddybearportraits.com" },
     moreLinks: [
       { label: "USNA portal", href: "https://usna.legacystudios.com" },
