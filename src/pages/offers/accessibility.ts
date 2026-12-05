@@ -7,10 +7,10 @@ export const accessibility: Offer = {
   line: "Works for everyone. Ready for 2027 and 2028.",
   title: "Accessibility fixes for ADA Title II deadlines | ZAC Consulting",
   description:
-    "Public agencies and HHS-funded health providers face accessibility deadlines in 2027 and 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it.",
+    "If your practice takes Medicare or Medicaid, your website has a federal accessibility deadline in 2027 or 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it.",
   serviceName: "Accessibility",
   serviceDescription:
-    "Manual accessibility testing and code fixes to WCAG 2.1 AA, for public agencies facing ADA Title II deadlines, HHS-funded health providers facing Section 504 deadlines, and private businesses. Findings ranked by risk, fixes made in the code, and a written record. No overlays.",
+    "If your practice takes Medicare or Medicaid, your website has a federal accessibility deadline in 2027 or 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it. Findings ranked by risk, fixes made in the code, and a written record. No overlays.",
   heroTitle: "Accessibility",
   heroIcon: { src: "/art/subpage/subpage-icon-accessibility.svg", width: 47, height: 47 },
   // TODO(Misha): no card design for Accessibility yet. The
