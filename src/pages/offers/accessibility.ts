@@ -4,7 +4,7 @@ import type { Offer } from "./types";
 export const accessibility: Offer = {
   path: "/accessibility",
   navTitle: "Accessibility",
-  line: "Works for everyone. Ready for the 2027 deadline.",
+  line: "Works for everyone. Ready for 2027 and 2028.",
   title: "Accessibility fixes for ADA Title II deadlines | ZAC Consulting",
   description:
     "Public agencies and HHS-funded health providers face accessibility deadlines in 2027 and 2028. We test by hand, fix the code to WCAG 2.1 AA, and document it.",
@@ -22,7 +22,7 @@ export const accessibility: Offer = {
   h1: "Accessibility and performance, corrected in the code.",
   subline: "Question 3 on our free [Reality Check](/reality-check) shows where you stand.",
   intro: [
-    "Public agencies and federally funded health providers have federal deadlines in 2027 and 2028 to make their websites work for people with disabilities. We test your site by hand, fix the code to WCAG 2.1 AA, and document what we did. We don't sell a scan or a widget.",
+    "If your practice takes Medicare or Medicaid, your website has a federal accessibility deadline in 2027 or 2028, depending on your size. Public agencies have them too. We test your site by hand, fix the code to WCAG 2.1 AA, and document what we did. We don't sell a scan or a widget.",
   ],
   blocks: [
     {

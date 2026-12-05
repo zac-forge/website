@@ -72,6 +72,21 @@ export const fixWeek: Offer = {
   // (subpage text cut), so the page and home now carry the same line.
   intro: [`${FIX_LEAD}.`],
   blocks: [
+    // Drew's copy pass of 2026-12-04: first on the page at his request, ahead
+    // of the steps the family order opens with. A title links to its offer's
+    // page where the offer has one.
+    {
+      heading: "What a week can fix",
+      kind: "titled",
+      view: "list",
+      items: [
+        { title: "[Accessibility](/accessibility).", body: "Your site brought to WCAG 2.1 AA and tested by hand." },
+        { title: "Speed and security.", body: "Faster pages, closed security holes, backups that work." },
+        { title: "[Platform Escape](/platform-escape).", body: "A simple site moved off WordPress or Wix, every link kept." },
+        { title: "[AI visibility](/ai-visibility).", body: "Found when your customers ask ChatGPT or Google." },
+        { title: "Brand refresh.", body: "The screen that looks most AI-made, redesigned by our design principal." },
+      ],
+    },
     {
       heading: "How the week runs",
       // The steps rail, with the calendar in its discs: the steps name

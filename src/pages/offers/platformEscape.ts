@@ -26,7 +26,7 @@ export const platformEscape: Offer = {
   intro: [
     "Think WordPress. A lot of simple business sites are on it because it's easy to update, but it's overkill, and it costs them in maintenance, security and speed.",
     "We move you to a lean setup you own.",
-    "We can do these all day long, for a fraction of the cost.",
+    "We can do these all day long.",
   ],
   blocks: [
     {

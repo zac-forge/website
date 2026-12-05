@@ -4,7 +4,8 @@
  */
 /**
  * body is optional on numbered steps, for a step that is one line. A titled
- * item may carry a short bullet list under its body.
+ * item may carry a short bullet list under its body. In the icon list
+ * (`view: "list"`) a title may carry one inline link, written [text](/path).
  */
 export type TitledItem = { title: string; body?: string; bullets?: string[] };
 

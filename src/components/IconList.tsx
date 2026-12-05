@@ -1,5 +1,6 @@
 import { step } from "../lib/reveal";
 import type { TitledItem } from "../pages/offers/types";
+import { InlineText } from "./FaqAccordion";
 
 /**
  * A list with a line icon per row, drawn in code in the credential band's
@@ -7,7 +8,8 @@ import type { TitledItem } from "../pages/offers/types";
  * list it is: a check for what is included, a cross for what is not, a
  * calendar for dates. Rows sit in two columns when every item is short. A
  * row may be a title with a body under it, so every "What you get" and
- * "What we check" on the offer pages is this one list (2026-11-22). The
+ * "What we check" on the offer pages is this one list (2026-11-22). A row's
+ * title may link to a page, in the subline's [text](/path) form. The
  * icons take the page's accent where a page sets one (--offer-accent-deep).
  */
 const ICONS = {
@@ -103,7 +105,9 @@ export function IconList({
             <span>{item}</span>
           ) : (
             <div>
-              <h3 className="icon-list-title">{item.title}</h3>
+              <h3 className="icon-list-title">
+                <InlineText text={item.title} />
+              </h3>
               {item.body ? <p className="icon-list-body">{item.body}</p> : null}
             </div>
           )}
